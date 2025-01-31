@@ -4,7 +4,7 @@ La librería adjunta **`whatsapp_message`** implementa los métodos esperados pa
 
 Es compatible, a la fecha de enero de 2025, con la documentación oficial: [reference/messages](https://developers.facebook.com/docs/whatsapp/cloud-api/reference/messages).
 
-El siguiente artículo explica cómo generar y obtener el identificador de número de teléfono, el `access_token`, y agregar los números para los casos de prueba. **Articulo no definido**
+El siguiente artículo explica cómo generar y obtener el identificador de número de teléfono, el `access_token`, y agregar los números para los casos de prueba. **Articulo en proceso**
 
 ## Ejemplos de construcción y envío de mensajes
 
